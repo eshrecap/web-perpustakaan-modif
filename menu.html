@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8">
+<title>Menu Navigasi Perpustakaan Digital</title>
+<meta name="description" content="Menu navigasi frame portal perpustakaan digital.">
+<meta name="robots" content="noindex nofollow">
+<base target="mainFrame">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html{min-height:100%;background:#fff}body{margin:0;padding:26px 18px;min-height:100vh;font-family:'Quicksand','Segoe UI',Arial,sans-serif;background:linear-gradient(180deg,#fff,#fff 45%,#fdf0f4)}
+h3{margin:0 0 6px;font:600 13px 'Quicksand',sans-serif;letter-spacing:3px;text-transform:uppercase;color:#c75d82}
+hr{border:0;border-top:1px solid rgba(219,112,147,.35);margin:12px 0 18px}
+ul{list-style:none;margin:0;padding:0}li{margin-bottom:10px}
+a{display:block;padding:11px 16px;border-radius:12px;color:#8a4f67;text-decoration:none;font-weight:600;font-size:14px;background:#fdf0f4;border-left:4px solid transparent;transition:.25s}
+a:hover,a.aktif{background:#c75d82;color:#fff;border-left-color:#e07a9f;padding-left:22px}
+</style></head>
+<body>
+<h3>Navigasi Utama</h3><hr>
+<ul id="nav">
+<li><a href="home.html" class="aktif">&#127968; Beranda</a></li>
+<li><a href="katalog.html">&#128214; Katalog Buku</a></li>
+<li><a href="pendaftaran.html">&#128221; Pendaftaran Anggota</a></li>
+<li><a href="hubungi.html">&#128231; Hubungi Admin</a></li>
+<li><a href="perpustakaan-digital.html">&#127963; Tentang Kami</a></li>
+</ul>
+<script>
+document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('click',function(){document.querySelectorAll('#nav a').forEach(function(x){x.classList.remove('aktif')});a.classList.add('aktif')})});
+</script>
+</body></html>

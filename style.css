@@ -1,0 +1,34 @@
+/* Portal Perpustakaan Digital - tema soft rose pink dan putih */
+:root{--navy:#c75d82;--navy2:#b34e73;--gold:#f9d5e1;--gold2:#f3b8cc;--paper:#fff;--cream:#fff;--mist:#fdf0f4;--ink:#5e4450;--line:#f3dce5;--serif:'Quicksand','Segoe UI',Arial,sans-serif;--sans:'Quicksand','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 34px;font-family:var(--sans);font-size:14.5px;line-height:1.7;color:var(--ink);background:#fff}
+h1,h2,h3{font-weight:700;font-family:var(--serif);color:var(--navy);line-height:1.25}
+h1{font-size:30px;margin:0 0 6px}
+h1::after{content:"";display:block;width:64px;height:4px;margin-top:10px;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+h2{font-size:22px;margin:30px 0 10px}
+p{margin:0 0 14px}
+a{color:SteelBlue}
+.lead{font-size:16px;color:var(--navy2)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;box-shadow:0 6px 18px rgba(199,93,130,.07);margin:18px 0}
+.quote{margin:20px 0;padding:16px 22px;border-left:5px solid var(--gold2);background:var(--mist);border-radius:0 12px 12px 0;font-family:var(--serif);font-style:normal;font-size:16px;font-weight:500;color:var(--navy2)}
+.media-box video{width:100%;max-width:560px;height:auto;border-radius:12px;border:3px solid var(--gold2);box-shadow:0 8px 20px rgba(199,93,130,.2);background:#000}
+audio{width:100%;max-width:560px;margin-top:4px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+footer{font-size:12px;text-align:center;color:SlateGray;margin-top:30px}
+input[type=submit],input[type=reset]{padding:10px 22px;border:0;border-radius:30px;font:600 13.5px var(--sans);cursor:pointer;background:var(--navy);color:#fff;transition:.25s}
+input[type=submit]:hover{background:var(--navy2);transform:translateY(-2px);box-shadow:0 6px 14px rgba(199,93,130,.3)}
+input[type=reset]{background:var(--line);color:var(--navy)}
+input[type=text],input[type=password],select,textarea{width:100%;max-width:380px;padding:10px 13px;border:1px solid #d8ccaa;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--navy);box-shadow:0 0 0 3px rgba(199,93,130,.12)}
+textarea{height:80px;resize:vertical}
+table.katalog{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(199,93,130,.09);border:1px solid var(--line)}
+.katalog th{background:var(--navy);color:#fff;padding:12px;font-weight:600;letter-spacing:.4px;border-bottom:1px solid #d96f93}
+.katalog td{padding:12px;text-align:center;border-bottom:1px solid var(--line)}
+.katalog tbody tr:nth-child(even){background:var(--mist)}
+.katalog tbody tr:hover{background:#fbe6ee}
+.katalog td.text-left{text-align:left;font-weight:600;color:var(--navy)}
+.katalog img{width:56px;height:80px;object-fit:cover;border-radius:6px;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.glossary dt{font-size:15px;font-weight:700;color:var(--navy);font-family:var(--serif)}
+.glossary dd{margin:0 0 12px 18px}
+.iframe-wrap{border:3px solid var(--gold2);border-radius:14px;overflow:hidden;box-shadow:0 8px 20px rgba(199,93,130,.15)}
+.iframe-wrap iframe{display:block;width:100%;border:0}
